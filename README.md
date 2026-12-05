@@ -1,6 +1,6 @@
 # Ex.No.7 – Develop a Prompt-Based Application Tailored to Personal Needs
 
-### **DATE:** 01/12/2026
+### **DATE:** 05/12/2026
 
 ### **REGISTER NUMBER:** 212225230272
 
